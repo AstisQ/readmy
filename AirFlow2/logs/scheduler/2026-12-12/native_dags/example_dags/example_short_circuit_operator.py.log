@@ -1,0 +1,35 @@
+[2026-12-12T18:40:13.177+0000] {processor.py:186} INFO - Started process (PID=71) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:13.177+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py for tasks to queue
+[2026-12-12T18:40:13.179+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:13.178+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:13.183+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:13.193+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:13.193+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-12T18:40:13.199+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:13.199+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_operator to None, run_after=None
+[2026-12-12T18:40:13.207+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py took 0.032 seconds
+[2026-12-12T18:40:24.107+0000] {processor.py:186} INFO - Started process (PID=64) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:24.108+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py for tasks to queue
+[2026-12-12T18:40:24.109+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:24.109+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:24.113+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:24.122+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:24.122+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-12T18:40:24.127+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:24.127+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_operator to None, run_after=None
+[2026-12-12T18:40:24.133+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py took 0.028 seconds
+[2026-12-12T18:40:55.846+0000] {processor.py:186} INFO - Started process (PID=127) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:55.846+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py for tasks to queue
+[2026-12-12T18:40:55.847+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:55.847+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:55.851+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:40:55.860+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:55.860+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-12T18:40:55.864+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:40:55.864+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_operator to None, run_after=None
+[2026-12-12T18:40:55.870+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py took 0.026 seconds
+[2026-12-12T18:41:26.682+0000] {processor.py:186} INFO - Started process (PID=195) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:41:26.682+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py for tasks to queue
+[2026-12-12T18:41:26.684+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:41:26.683+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:41:26.687+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:41:26.696+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:41:26.696+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-12T18:41:26.700+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:41:26.700+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_operator to None, run_after=None
+[2026-12-12T18:41:26.706+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py took 0.026 seconds
+[2026-12-12T18:41:57.633+0000] {processor.py:186} INFO - Started process (PID=257) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:41:57.633+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py for tasks to queue
+[2026-12-12T18:41:57.634+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:41:57.634+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:41:57.638+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_operator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py
+[2026-12-12T18:41:57.647+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:41:57.647+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-12T18:41:57.652+0000] {logging_mixin.py:190} INFO - [2026-12-12T18:41:57.652+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_operator to None, run_after=None
+[2026-12-12T18:41:57.661+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_operator.py took 0.031 seconds

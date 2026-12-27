@@ -1,0 +1,546 @@
+[2026-12-18T00:22:32.536+0000] {processor.py:186} INFO - Started process (PID=1882) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T00:22:32.537+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T00:22:32.538+0000] {logging_mixin.py:190} INFO - [2026-12-18T00:22:32.538+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T00:22:32.551+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T00:22:32.572+0000] {logging_mixin.py:190} INFO - [2026-12-18T00:22:32.572+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T00:22:32.582+0000] {logging_mixin.py:190} INFO - [2026-12-18T00:22:32.582+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T00:22:32.594+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.063 seconds
+[2026-12-18T00:55:51.705+0000] {processor.py:186} INFO - Started process (PID=1945) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T00:55:51.706+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T00:55:51.709+0000] {logging_mixin.py:190} INFO - [2026-12-18T00:55:51.709+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T00:55:51.718+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T00:55:51.743+0000] {logging_mixin.py:190} INFO - [2026-12-18T00:55:51.743+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T00:55:51.756+0000] {logging_mixin.py:190} INFO - [2026-12-18T00:55:51.756+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T00:55:51.775+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.074 seconds
+[2026-12-18T01:45:34.895+0000] {processor.py:186} INFO - Started process (PID=2008) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T01:45:34.896+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T01:45:34.896+0000] {logging_mixin.py:190} INFO - [2026-12-18T01:45:34.896+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T01:45:34.902+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T01:45:34.912+0000] {logging_mixin.py:190} INFO - [2026-12-18T01:45:34.912+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T01:45:34.918+0000] {logging_mixin.py:190} INFO - [2026-12-18T01:45:34.918+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T01:45:34.924+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.032 seconds
+[2026-12-18T02:42:08.882+0000] {processor.py:186} INFO - Started process (PID=2071) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T02:42:08.882+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T02:42:08.885+0000] {logging_mixin.py:190} INFO - [2026-12-18T02:42:08.885+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T02:42:08.898+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T02:42:08.941+0000] {logging_mixin.py:190} INFO - [2026-12-18T02:42:08.941+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T02:42:08.950+0000] {logging_mixin.py:190} INFO - [2026-12-18T02:42:08.950+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T02:42:08.966+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.087 seconds
+[2026-12-18T03:14:55.781+0000] {processor.py:186} INFO - Started process (PID=2134) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T03:14:55.782+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T03:14:55.783+0000] {logging_mixin.py:190} INFO - [2026-12-18T03:14:55.783+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T03:14:55.793+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T03:14:55.818+0000] {logging_mixin.py:190} INFO - [2026-12-18T03:14:55.817+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T03:14:55.828+0000] {logging_mixin.py:190} INFO - [2026-12-18T03:14:55.828+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T03:14:55.839+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.063 seconds
+[2026-12-18T03:48:54.133+0000] {processor.py:186} INFO - Started process (PID=2197) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T03:48:54.134+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T03:48:54.139+0000] {logging_mixin.py:190} INFO - [2026-12-18T03:48:54.138+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T03:48:54.159+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T03:48:54.189+0000] {logging_mixin.py:190} INFO - [2026-12-18T03:48:54.188+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T03:48:54.206+0000] {logging_mixin.py:190} INFO - [2026-12-18T03:48:54.206+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T03:48:54.224+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2026-12-18T04:55:37.074+0000] {processor.py:186} INFO - Started process (PID=2260) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T04:55:37.074+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T04:55:37.075+0000] {logging_mixin.py:190} INFO - [2026-12-18T04:55:37.074+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T04:55:37.081+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T04:55:37.095+0000] {logging_mixin.py:190} INFO - [2026-12-18T04:55:37.095+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T04:55:37.102+0000] {logging_mixin.py:190} INFO - [2026-12-18T04:55:37.102+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T04:55:37.112+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.041 seconds
+[2026-12-18T05:19:45.412+0000] {processor.py:186} INFO - Started process (PID=2323) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T05:19:45.414+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T05:19:45.417+0000] {logging_mixin.py:190} INFO - [2026-12-18T05:19:45.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T05:19:45.438+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T05:19:45.480+0000] {logging_mixin.py:190} INFO - [2026-12-18T05:19:45.480+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T05:19:45.502+0000] {logging_mixin.py:190} INFO - [2026-12-18T05:19:45.501+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T05:19:45.537+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.136 seconds
+[2026-12-18T06:01:39.573+0000] {processor.py:186} INFO - Started process (PID=2386) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T06:01:39.575+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T06:01:39.576+0000] {logging_mixin.py:190} INFO - [2026-12-18T06:01:39.576+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T06:01:39.591+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T06:01:39.623+0000] {logging_mixin.py:190} INFO - [2026-12-18T06:01:39.622+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T06:01:39.638+0000] {logging_mixin.py:190} INFO - [2026-12-18T06:01:39.638+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T06:01:39.657+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.091 seconds
+[2026-12-18T07:20:33.250+0000] {processor.py:186} INFO - Started process (PID=2449) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T07:20:33.252+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T07:20:33.254+0000] {logging_mixin.py:190} INFO - [2026-12-18T07:20:33.254+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T07:20:33.275+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T07:20:33.317+0000] {logging_mixin.py:190} INFO - [2026-12-18T07:20:33.317+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T07:20:33.346+0000] {logging_mixin.py:190} INFO - [2026-12-18T07:20:33.345+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T07:20:33.384+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.141 seconds
+[2026-12-18T08:36:38.099+0000] {processor.py:186} INFO - Started process (PID=2512) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T08:36:38.101+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T08:36:38.102+0000] {logging_mixin.py:190} INFO - [2026-12-18T08:36:38.102+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T08:36:38.114+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T08:36:38.136+0000] {logging_mixin.py:190} INFO - [2026-12-18T08:36:38.136+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T08:36:38.148+0000] {logging_mixin.py:190} INFO - [2026-12-18T08:36:38.148+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T08:36:38.162+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.068 seconds
+[2026-12-18T09:56:25.944+0000] {processor.py:186} INFO - Started process (PID=2575) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T09:56:25.945+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T09:56:25.946+0000] {logging_mixin.py:190} INFO - [2026-12-18T09:56:25.946+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T09:56:25.956+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T09:56:25.974+0000] {logging_mixin.py:190} INFO - [2026-12-18T09:56:25.974+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T09:56:25.984+0000] {logging_mixin.py:190} INFO - [2026-12-18T09:56:25.984+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T09:56:25.996+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.058 seconds
+[2026-12-18T10:40:28.154+0000] {processor.py:186} INFO - Started process (PID=2638) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T10:40:28.155+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T10:40:28.156+0000] {logging_mixin.py:190} INFO - [2026-12-18T10:40:28.156+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T10:40:28.164+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T10:40:28.182+0000] {logging_mixin.py:190} INFO - [2026-12-18T10:40:28.182+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T10:40:28.191+0000] {logging_mixin.py:190} INFO - [2026-12-18T10:40:28.191+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T10:40:28.201+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.052 seconds
+[2026-12-18T11:54:08.741+0000] {processor.py:186} INFO - Started process (PID=2701) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T11:54:08.742+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T11:54:08.743+0000] {logging_mixin.py:190} INFO - [2026-12-18T11:54:08.743+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T11:54:08.750+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T11:54:08.765+0000] {logging_mixin.py:190} INFO - [2026-12-18T11:54:08.765+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T11:54:08.773+0000] {logging_mixin.py:190} INFO - [2026-12-18T11:54:08.773+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T11:54:08.782+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.044 seconds
+[2026-12-18T12:25:36.246+0000] {processor.py:186} INFO - Started process (PID=2764) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T12:25:36.247+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T12:25:36.248+0000] {logging_mixin.py:190} INFO - [2026-12-18T12:25:36.248+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T12:25:36.258+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T12:25:36.279+0000] {logging_mixin.py:190} INFO - [2026-12-18T12:25:36.279+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T12:25:36.289+0000] {logging_mixin.py:190} INFO - [2026-12-18T12:25:36.289+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T12:25:36.303+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.062 seconds
+[2026-12-18T12:58:02.524+0000] {processor.py:186} INFO - Started process (PID=2827) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T12:58:02.525+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T12:58:02.526+0000] {logging_mixin.py:190} INFO - [2026-12-18T12:58:02.526+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T12:58:02.535+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T12:58:02.553+0000] {logging_mixin.py:190} INFO - [2026-12-18T12:58:02.552+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T12:58:02.562+0000] {logging_mixin.py:190} INFO - [2026-12-18T12:58:02.561+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T12:58:02.572+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.053 seconds
+[2026-12-18T13:41:48.841+0000] {processor.py:186} INFO - Started process (PID=2890) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T13:41:48.842+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T13:41:48.843+0000] {logging_mixin.py:190} INFO - [2026-12-18T13:41:48.843+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T13:41:48.853+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T13:41:48.871+0000] {logging_mixin.py:190} INFO - [2026-12-18T13:41:48.871+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T13:41:48.881+0000] {logging_mixin.py:190} INFO - [2026-12-18T13:41:48.881+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T13:41:48.892+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.055 seconds
+[2026-12-18T14:27:35.723+0000] {processor.py:186} INFO - Started process (PID=2953) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T14:27:35.724+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T14:27:35.725+0000] {logging_mixin.py:190} INFO - [2026-12-18T14:27:35.725+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T14:27:35.736+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T14:27:35.758+0000] {logging_mixin.py:190} INFO - [2026-12-18T14:27:35.758+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T14:27:35.769+0000] {logging_mixin.py:190} INFO - [2026-12-18T14:27:35.769+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T14:27:35.782+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.065 seconds
+[2026-12-18T15:28:43.303+0000] {processor.py:186} INFO - Started process (PID=3016) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T15:28:43.304+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T15:28:43.305+0000] {logging_mixin.py:190} INFO - [2026-12-18T15:28:43.305+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T15:28:43.315+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T15:28:43.337+0000] {logging_mixin.py:190} INFO - [2026-12-18T15:28:43.336+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T15:28:43.355+0000] {logging_mixin.py:190} INFO - [2026-12-18T15:28:43.355+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T15:28:43.373+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.075 seconds
+[2026-12-18T15:54:03.253+0000] {processor.py:186} INFO - Started process (PID=3079) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T15:54:03.255+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T15:54:03.256+0000] {logging_mixin.py:190} INFO - [2026-12-18T15:54:03.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T15:54:03.268+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T15:54:03.293+0000] {logging_mixin.py:190} INFO - [2026-12-18T15:54:03.292+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T15:54:03.308+0000] {logging_mixin.py:190} INFO - [2026-12-18T15:54:03.308+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T15:54:03.331+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.085 seconds
+[2026-12-18T16:33:16.334+0000] {processor.py:186} INFO - Started process (PID=3142) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T16:33:16.337+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T16:33:16.339+0000] {logging_mixin.py:190} INFO - [2026-12-18T16:33:16.339+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T16:33:16.360+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T16:33:16.406+0000] {logging_mixin.py:190} INFO - [2026-12-18T16:33:16.405+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T16:33:16.431+0000] {logging_mixin.py:190} INFO - [2026-12-18T16:33:16.430+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T16:33:16.466+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.142 seconds
+[2026-12-18T16:49:56.324+0000] {processor.py:186} INFO - Started process (PID=3205) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T16:49:56.325+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T16:49:56.325+0000] {logging_mixin.py:190} INFO - [2026-12-18T16:49:56.325+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T16:49:56.331+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T16:49:56.340+0000] {logging_mixin.py:190} INFO - [2026-12-18T16:49:56.340+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T16:49:56.346+0000] {logging_mixin.py:190} INFO - [2026-12-18T16:49:56.345+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T16:49:56.352+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T17:12:38.115+0000] {processor.py:186} INFO - Started process (PID=3268) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T17:12:38.119+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T17:12:38.122+0000] {logging_mixin.py:190} INFO - [2026-12-18T17:12:38.121+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T17:12:38.146+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T17:12:38.193+0000] {logging_mixin.py:190} INFO - [2026-12-18T17:12:38.192+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T17:12:38.216+0000] {logging_mixin.py:190} INFO - [2026-12-18T17:12:38.216+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T17:12:38.264+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.157 seconds
+[2026-12-18T17:42:59.929+0000] {processor.py:186} INFO - Started process (PID=3331) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T17:42:59.930+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T17:42:59.931+0000] {logging_mixin.py:190} INFO - [2026-12-18T17:42:59.931+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T17:42:59.939+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T17:42:59.956+0000] {logging_mixin.py:190} INFO - [2026-12-18T17:42:59.955+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T17:42:59.964+0000] {logging_mixin.py:190} INFO - [2026-12-18T17:42:59.964+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T17:42:59.973+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.047 seconds
+[2026-12-18T18:10:29.851+0000] {processor.py:186} INFO - Started process (PID=3394) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:10:29.852+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:10:29.853+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:10:29.853+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:10:29.865+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:10:29.885+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:10:29.885+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:10:29.893+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:10:29.893+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:10:29.905+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.057 seconds
+[2026-12-18T18:11:01.773+0000] {processor.py:186} INFO - Started process (PID=3456) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:11:01.774+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:11:01.775+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:11:01.774+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:11:01.780+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:11:01.792+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:11:01.792+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:11:01.798+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:11:01.797+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:11:01.804+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.034 seconds
+[2026-12-18T18:11:33.635+0000] {processor.py:186} INFO - Started process (PID=3519) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:11:33.636+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:11:33.636+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:11:33.636+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:11:33.649+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:11:33.672+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:11:33.672+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:11:33.678+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:11:33.678+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:11:33.686+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.053 seconds
+[2026-12-18T18:12:05.538+0000] {processor.py:186} INFO - Started process (PID=3582) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:12:05.538+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:12:05.539+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:12:05.538+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:12:05.543+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:12:05.553+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:12:05.553+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:12:05.558+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:12:05.558+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:12:05.564+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:12:36.693+0000] {processor.py:186} INFO - Started process (PID=3645) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:12:36.694+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:12:36.695+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:12:36.694+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:12:36.700+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:12:36.710+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:12:36.710+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:12:36.716+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:12:36.715+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:12:36.722+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.031 seconds
+[2026-12-18T18:13:08.964+0000] {processor.py:186} INFO - Started process (PID=3708) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:13:08.964+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:13:08.965+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:13:08.965+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:13:08.970+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:13:08.979+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:13:08.979+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:13:08.984+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:13:08.984+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:13:08.990+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:13:41.238+0000] {processor.py:186} INFO - Started process (PID=3771) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:13:41.238+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:13:41.239+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:13:41.239+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:13:41.244+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:13:41.254+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:13:41.253+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:13:41.259+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:13:41.259+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:13:41.265+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T18:14:14.174+0000] {processor.py:186} INFO - Started process (PID=3834) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:14:14.175+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:14:14.176+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:14:14.176+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:14:14.181+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:14:14.194+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:14:14.194+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:14:14.199+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:14:14.199+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:14:14.206+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.035 seconds
+[2026-12-18T18:14:45.331+0000] {processor.py:186} INFO - Started process (PID=3897) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:14:45.332+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:14:45.332+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:14:45.332+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:14:45.337+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:14:45.347+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:14:45.347+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:14:45.352+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:14:45.352+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:14:45.358+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T18:15:17.402+0000] {processor.py:186} INFO - Started process (PID=3960) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:15:17.402+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:15:17.403+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:15:17.403+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:15:17.408+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:15:17.418+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:15:17.418+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:15:17.422+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:15:17.422+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:15:17.428+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:15:49.712+0000] {processor.py:186} INFO - Started process (PID=4023) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:15:49.713+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:15:49.713+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:15:49.713+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:15:49.719+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:15:49.730+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:15:49.729+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:15:49.735+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:15:49.735+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:15:49.741+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.031 seconds
+[2026-12-18T18:16:22.033+0000] {processor.py:186} INFO - Started process (PID=4086) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:16:22.034+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:16:22.034+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:16:22.034+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:16:22.039+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:16:22.048+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:16:22.048+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:16:22.053+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:16:22.053+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:16:22.059+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.028 seconds
+[2026-12-18T18:16:54.473+0000] {processor.py:186} INFO - Started process (PID=4149) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:16:54.473+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:16:54.474+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:16:54.474+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:16:54.479+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:16:54.488+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:16:54.488+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:16:54.493+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:16:54.493+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:16:54.499+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:17:25.626+0000] {processor.py:186} INFO - Started process (PID=4211) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:17:25.626+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:17:25.628+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:17:25.627+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:17:25.633+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:17:25.643+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:17:25.643+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:17:25.648+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:17:25.648+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:17:25.656+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.033 seconds
+[2026-12-18T18:17:57.881+0000] {processor.py:186} INFO - Started process (PID=4276) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:17:57.881+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:17:57.882+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:17:57.882+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:17:57.887+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:17:57.896+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:17:57.896+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:17:57.902+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:17:57.902+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:17:57.907+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:18:30.068+0000] {processor.py:186} INFO - Started process (PID=4345) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:18:30.069+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:18:30.069+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:18:30.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:18:30.074+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:18:30.084+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:18:30.084+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:18:30.088+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:18:30.088+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:18:30.095+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:19:02.251+0000] {processor.py:186} INFO - Started process (PID=4408) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:19:02.252+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:19:02.252+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:19:02.252+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:19:02.257+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:19:02.267+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:19:02.267+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:19:02.271+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:19:02.271+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:19:02.278+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:19:34.561+0000] {processor.py:186} INFO - Started process (PID=4470) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:19:34.561+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:19:34.563+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:19:34.563+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:19:34.570+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:19:34.582+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:19:34.581+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:19:34.588+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:19:34.588+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:19:34.601+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.043 seconds
+[2026-12-18T18:20:07.002+0000] {processor.py:186} INFO - Started process (PID=4540) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:20:07.003+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:20:07.003+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:20:07.003+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:20:07.009+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:20:07.018+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:20:07.018+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:20:07.023+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:20:07.023+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:20:07.029+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:20:40.210+0000] {processor.py:186} INFO - Started process (PID=4603) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:20:40.211+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:20:40.211+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:20:40.211+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:20:40.216+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:20:40.226+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:20:40.226+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:20:40.231+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:20:40.231+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:20:40.238+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T18:21:12.047+0000] {processor.py:186} INFO - Started process (PID=4672) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:21:12.047+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:21:12.048+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:21:12.048+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:21:12.054+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:21:12.104+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:21:12.104+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:21:12.109+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:21:12.109+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:21:12.116+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.072 seconds
+[2026-12-18T18:21:44.855+0000] {processor.py:186} INFO - Started process (PID=4735) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:21:44.856+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:21:44.857+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:21:44.857+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:21:44.864+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:21:44.877+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:21:44.877+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:21:44.883+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:21:44.883+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:21:44.892+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.041 seconds
+[2026-12-18T18:22:16.613+0000] {processor.py:186} INFO - Started process (PID=4797) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:22:16.614+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:22:16.616+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:22:16.615+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:22:16.621+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:22:16.632+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:22:16.632+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:22:16.640+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:22:16.639+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:22:16.648+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.037 seconds
+[2026-12-18T18:22:48.992+0000] {processor.py:186} INFO - Started process (PID=4861) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:22:48.992+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:22:48.994+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:22:48.993+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:22:49.000+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:22:49.011+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:22:49.011+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:22:49.017+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:22:49.017+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:22:49.027+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.039 seconds
+[2026-12-18T18:23:21.162+0000] {processor.py:186} INFO - Started process (PID=4924) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:23:21.162+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:23:21.163+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:23:21.162+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:23:21.168+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:23:21.177+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:23:21.177+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:23:21.182+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:23:21.182+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:23:21.188+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:23:53.280+0000] {processor.py:186} INFO - Started process (PID=4987) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:23:53.281+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:23:53.281+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:23:53.281+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:23:53.287+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:23:53.297+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:23:53.296+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:23:53.302+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:23:53.302+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:23:53.308+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T18:24:25.301+0000] {processor.py:186} INFO - Started process (PID=5050) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:24:25.302+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:24:25.302+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:24:25.302+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:24:25.307+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:24:25.317+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:24:25.317+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:24:25.324+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:24:25.324+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:24:25.338+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.039 seconds
+[2026-12-18T18:24:57.517+0000] {processor.py:186} INFO - Started process (PID=5113) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:24:57.518+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:24:57.518+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:24:57.518+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:24:57.524+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:24:57.535+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:24:57.535+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:24:57.540+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:24:57.540+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:24:57.546+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.032 seconds
+[2026-12-18T18:25:29.790+0000] {processor.py:186} INFO - Started process (PID=5182) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:25:29.790+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:25:29.790+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:25:29.790+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:25:29.796+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:25:29.805+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:25:29.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:25:29.811+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:25:29.811+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:25:29.817+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T18:26:02.282+0000] {processor.py:186} INFO - Started process (PID=5252) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:26:02.282+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:26:02.283+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:26:02.282+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:26:02.288+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:26:02.297+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:26:02.297+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:26:02.302+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:26:02.302+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:26:02.308+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:26:35.414+0000] {processor.py:186} INFO - Started process (PID=5315) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:26:35.416+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:26:35.416+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:26:35.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:26:35.421+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:26:35.431+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:26:35.431+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:26:35.438+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:26:35.438+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:26:35.448+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.036 seconds
+[2026-12-18T18:27:06.694+0000] {processor.py:186} INFO - Started process (PID=5378) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:27:06.694+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:27:06.695+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:27:06.694+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:27:06.700+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:27:06.709+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:27:06.709+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:27:06.714+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:27:06.714+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:27:06.720+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:27:39.001+0000] {processor.py:186} INFO - Started process (PID=5441) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:27:39.002+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:27:39.002+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:27:39.002+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:27:39.008+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:27:39.019+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:27:39.019+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:27:39.025+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:27:39.025+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:27:39.033+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.035 seconds
+[2026-12-18T18:28:11.329+0000] {processor.py:186} INFO - Started process (PID=5504) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:28:11.329+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:28:11.330+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:28:11.330+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:28:11.338+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:28:11.352+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:28:11.352+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:28:11.359+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:28:11.359+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:28:11.372+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.046 seconds
+[2026-12-18T18:28:43.457+0000] {processor.py:186} INFO - Started process (PID=5567) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:28:43.457+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:28:43.458+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:28:43.458+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:28:43.463+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:28:43.473+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:28:43.473+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:28:43.478+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:28:43.478+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:28:43.484+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:29:15.335+0000] {processor.py:186} INFO - Started process (PID=5630) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:29:15.336+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:29:15.336+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:29:15.336+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:29:15.342+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:29:15.352+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:29:15.352+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:29:15.357+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:29:15.357+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:29:15.362+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.030 seconds
+[2026-12-18T18:29:47.274+0000] {processor.py:186} INFO - Started process (PID=5693) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:29:47.274+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:29:47.275+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:29:47.275+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:29:47.281+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:29:47.292+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:29:47.292+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:29:47.297+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:29:47.297+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:29:47.304+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.033 seconds
+[2026-12-18T18:30:18.078+0000] {processor.py:186} INFO - Started process (PID=5760) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:30:18.078+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:30:18.079+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:30:18.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:30:18.084+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:30:18.094+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:30:18.094+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:30:18.100+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:30:18.100+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:30:18.106+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.031 seconds
+[2026-12-18T18:30:48.499+0000] {processor.py:186} INFO - Started process (PID=5822) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:30:48.500+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:30:48.500+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:30:48.500+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:30:48.505+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:30:48.515+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:30:48.515+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:30:48.520+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:30:48.520+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:30:48.526+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.029 seconds
+[2026-12-18T18:31:18.547+0000] {processor.py:186} INFO - Started process (PID=5884) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:31:18.547+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:31:18.548+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:31:18.548+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:31:18.556+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:31:18.571+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:31:18.571+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:31:18.577+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:31:18.577+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:31:18.590+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.046 seconds
+[2026-12-18T18:31:48.780+0000] {processor.py:186} INFO - Started process (PID=5947) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:31:48.781+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:31:48.781+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:31:48.781+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:31:48.788+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:31:48.801+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:31:48.801+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:31:48.806+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:31:48.806+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:31:48.816+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.039 seconds
+[2026-12-18T18:32:19.761+0000] {processor.py:186} INFO - Started process (PID=6012) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:32:19.761+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:32:19.764+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:32:19.763+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:32:19.769+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:32:19.779+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:32:19.779+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:32:19.784+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:32:19.784+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:32:19.795+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.037 seconds
+[2026-12-18T18:32:50.748+0000] {processor.py:186} INFO - Started process (PID=6075) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:32:50.748+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:32:50.749+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:32:50.749+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:32:50.755+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:32:50.769+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:32:50.769+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:32:50.776+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:32:50.775+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:32:50.786+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.041 seconds
+[2026-12-18T18:33:20.905+0000] {processor.py:186} INFO - Started process (PID=6138) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:33:20.906+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:33:20.906+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:33:20.906+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:33:20.915+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:33:20.935+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:33:20.935+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:33:20.941+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:33:20.941+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:33:20.951+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.049 seconds
+[2026-12-18T18:33:51.096+0000] {processor.py:186} INFO - Started process (PID=6201) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:33:51.096+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:33:51.097+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:33:51.096+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:33:51.102+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:33:51.112+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:33:51.112+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:33:51.119+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:33:51.119+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:33:51.128+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.035 seconds
+[2026-12-18T18:34:22.092+0000] {processor.py:186} INFO - Started process (PID=6264) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:34:22.092+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:34:22.093+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:34:22.093+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:34:22.099+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:34:22.115+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:34:22.115+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:34:22.122+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:34:22.122+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:34:22.133+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.044 seconds
+[2026-12-18T18:34:53.158+0000] {processor.py:186} INFO - Started process (PID=6327) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:34:53.158+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:34:53.159+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:34:53.159+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:34:53.165+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:34:53.175+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:34:53.174+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:34:53.180+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:34:53.180+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:34:53.186+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.031 seconds
+[2026-12-18T18:38:13.508+0000] {processor.py:186} INFO - Started process (PID=106) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:38:13.509+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:38:13.510+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:38:13.510+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:38:13.515+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:38:13.527+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:38:13.527+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:38:13.532+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:38:13.532+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:38:13.538+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.033 seconds
+[2026-12-18T18:38:44.228+0000] {processor.py:186} INFO - Started process (PID=168) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:38:44.228+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:38:44.229+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:38:44.229+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:38:44.234+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:38:44.243+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:38:44.243+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:38:44.248+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:38:44.248+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:38:44.253+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.028 seconds
+[2026-12-18T18:39:14.712+0000] {processor.py:186} INFO - Started process (PID=230) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:39:14.713+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:39:14.715+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:39:14.715+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:39:14.722+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:39:14.735+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:39:14.735+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:39:14.743+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:39:14.743+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:39:14.749+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.039 seconds
+[2026-12-18T18:39:44.896+0000] {processor.py:186} INFO - Started process (PID=293) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:39:44.897+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:39:44.898+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:39:44.898+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:39:44.903+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:39:44.915+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:39:44.914+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:39:44.920+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:39:44.920+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:39:44.926+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.033 seconds
+[2026-12-18T18:40:15.560+0000] {processor.py:186} INFO - Started process (PID=355) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:40:15.562+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:40:15.563+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:40:15.563+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:40:15.567+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:40:15.578+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:40:15.578+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:40:15.583+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:40:15.583+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:40:15.589+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.031 seconds
+[2026-12-18T18:40:46.104+0000] {processor.py:186} INFO - Started process (PID=417) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:40:46.104+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:40:46.106+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:40:46.106+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:40:46.115+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:40:46.132+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:40:46.132+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:40:46.143+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:40:46.142+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:40:46.153+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.052 seconds
+[2026-12-18T18:41:16.988+0000] {processor.py:186} INFO - Started process (PID=480) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:41:16.988+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2026-12-18T18:41:16.989+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:41:16.989+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:41:16.997+0000] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py
+[2026-12-18T18:41:17.014+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:41:17.013+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-18T18:41:17.021+0000] {logging_mixin.py:190} INFO - [2026-12-18T18:41:17.021+0000] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2026-12-18T18:41:17.028+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_sensors.py took 0.043 seconds

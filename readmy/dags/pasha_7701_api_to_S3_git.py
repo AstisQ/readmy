@@ -183,6 +183,7 @@ def api_download(**context):
 
     filename = f"pasha_7701/{business_date}.parquet"
 
+     # Сохранить в Parquet
     if not df.empty:
         buffer = io.BytesIO()
         df.to_parquet(buffer, index=False)
