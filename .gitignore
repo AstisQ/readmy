@@ -6,10 +6,15 @@ __pycache__/
 
 # Airflow
 AirFlow2/
-# SILO storage data
-SILO/data/
+
+# SILO
+SILO/
 
 # Halltape Spark Cluster
 HalltapeSparkCluster/
 
-SILO/
+# Steam generated data
+Api_Dag/jupyter_notebooks/steam_data_Astikson/*.csv
+Api_Dag/jupyter_notebooks/steam_data_Astikson/*.json
+Api_Dag/jupyter_notebooks/steam_data_Astikson/*.parquet
+Api_Dag/jupyter_notebooks/steam_data_Astikson/*.png
