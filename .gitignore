@@ -4,8 +4,10 @@ __pycache__/
 .ipynb_checkpoints/
 *.py[cod]
 
-# Airflow logs
-AirFlow2/logs/
-
+# Airflow
+AirFlow2/
 # SILO storage data
 SILO/data/
+
+# Halltape Spark Cluster
+HalltapeSparkCluster/
